@@ -33,7 +33,7 @@ When creators publish long-form tutorials, lectures, or podcasts, their audience
 
 ---
 
-## 4. The solution
+## The solution
 
 EduTubers is a full-source content intelligence platform that transforms long-form media—such as YouTube videos, podcasts, articles, and PDFs—into interactive, high-retention audience experiences. By combining IBM Granite 3.0’s 128K context window via watsonx.ai with OpenAI asset generation, EduTubers ingests up to 3 media files simultaneously without tail-end truncation, dynamically building 5 active-recall learning formats (Flashcard Decks, Audience Quizzes, Practice Tasks, Content Guides, and Illustrated Explainers) in under 45 seconds. Creators retain 100% editing control through built-in studio editors before sharing custom public links, while audience quiz attempts feed directly into creator analytics to track comprehension and generate actionable follow-up video scripts.
 
